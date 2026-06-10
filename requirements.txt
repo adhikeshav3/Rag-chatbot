@@ -1,0 +1,12 @@
+flask>=3.1.0
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+langchain-classic
+langchain-text-splitters
+langchain-core
+faiss-cpu
+pypdf
+python-dotenv
+sentence-transformers
